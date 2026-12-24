@@ -13,7 +13,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.navigationdemo.ui.theme.NavigationDemoTheme
 import androidx.navigation3.runtime.NavKey
-import androidx.navigation3.runtime.entry
+//import androidx.navigation3.runtime.entry -
+// выдаёт ошибку на версии navigation 1.0.0 - а версия alpha05 не работает и крашит проект
 import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
